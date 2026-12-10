@@ -1,0 +1,5 @@
+Command: PUT http://localhost:5000/customer/auth/review/1
+Username: Savva
+Review: A very interesting and enjoyable book!
+Message: Review added/updated successfully
+Reviews: Savva = A very interesting and enjoyable book!

@@ -1,0 +1,4 @@
+Command: POST http://localhost:5000/register
+Request body: {"password":"123456","username":"Savva"}
+Output:
+Message: User successfully registered
