@@ -1,2 +1,5 @@
-Command: DELETE /customer/auth/review/1
-Message: Review deleted successfully
+Command:
+curl.exe -s -X DELETE "http://localhost:5000/customer/auth/review/1" `
+-H "Authorization: Bearer $token"
+Output:
+{"message":"Review deleted successfully","reviews":{}}

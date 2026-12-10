@@ -1,4 +1,6 @@
-Command: POST http://localhost:5000/register
-Request body: {"password":"123456","username":"Savva"}
+Command:
+curl.exe -s -X POST "http://localhost:5000/register" `
+-H "Content-Type: application/json" `
+--data-binary "@$bodyFile"
 Output:
-Message: User successfully registered
+{"message":"User successfully registered"}

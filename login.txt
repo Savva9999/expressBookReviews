@@ -1,4 +1,6 @@
-Command: POST http://localhost:5000/customer/login
-Username: Savva
-Message: Login successful
-Token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IlNhdnZhIiwiaWF0IjoxNzk2OTA2NTI2LCJleHAiOjE3OTY5MTAxMjZ9.DjqifxIw-bYlzDhaXyFexkgvm3gp11i11tCJk_3tjSE
+Command:
+curl.exe -s -X POST "http://localhost:5000/customer/login" `
+-H "Content-Type: application/json" `
+--data-binary "@$loginFile"
+Output:
+{"message":"Login successful","token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IlNhdnZhUTciLCJpYXQiOjE3OTY5MTg5NTgsImV4cCI6MTc5NjkyMjU1OH0.HE_AZaRn5rYQ1en02Q0pYMN88M-HoHxTaJVS2a8aRgE"}
